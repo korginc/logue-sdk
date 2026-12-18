@@ -49,4 +49,3 @@
  | 0x6a736f6e ('json') | [Jason Moore](https://github.com/casconed) |
  | 0x735A585A ('sZXZ') | [sZXZ](https://github.com/sZXZ) |
  | 0x53535550 ('SSUP') | [The Signal Supply](https://thesignalsupply.com) |
- 
